@@ -22,7 +22,7 @@ The Kit form `6adb48b02b` remains explicitly scoped to Horizon of Steel.
 Do not label that form as studio-wide or Lone Sands updates without changing its subscriber preferences and email automation first.
 The Discord invitation (`discord.gg/vQJ4BgkZwd`) is the studio's server, which covers every Odyssos game; Horizon of Steel has its own category there.
 New games should receive their own catalog entry with real artwork, accurate availability, and working links.
-It's a Montage's card says "Coming to Steam" and links its own site, https://itsamontage.com/, and press kit; add its Steam page link once the store page is public.
+It's a Montage's card says "Coming to Steam" and links its Steam page (app 5577910, with the same studio UTM parameters as Horizon of Steel's), its own site, https://itsamontage.com/, and its press kit.
 `site/media/its-a-montage-trailer.mp4` stays for links shared before the game had its own site.
 
 ## Copy

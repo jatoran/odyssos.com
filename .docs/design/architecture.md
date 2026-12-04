@@ -13,7 +13,7 @@ GitHub stores the source but does not automatically deploy it.
 
 Lone Sands links to https://lonesands.com/ and its film section.
 Horizon links to https://horizonofsteel.com/, its press kit, and Steam app 5438430 with studio-specific UTM parameters.
-It's a Montage links to https://itsamontage.com/ and its press kit; its Steam store page is not public yet.
+It's a Montage links to Steam app 5577910 with the same studio-specific UTM parameters, https://itsamontage.com/, and its press kit.
 The trailer in `site/media/` (under Workers' 25 MiB limit for one asset) stays for links shared before the game had its own site.
 Odyssos links to the game at https://odyssos.io/ and its itch.io page.
 Contact uses `contact@odyssos.com`.
